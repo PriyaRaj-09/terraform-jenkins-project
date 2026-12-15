@@ -5,7 +5,11 @@ pipeline {
         disableConcurrentBuilds()
         timeout(time: 60, unit: 'MINUTES')
     }
-
+    
+    triggers {
+        githubPush()
+    }
+    
     environment {
         AWS_REGION = 'ap-south-1'
         TF_IN_AUTOMATION = 'true'
