@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "tfstate-priya-2026-12345"
+    bucket       = "tfstate-devi-2026-12345"
     key          = "project4/terraform.tfstate"
     region       = "ap-south-1"
     use_lockfile = true
